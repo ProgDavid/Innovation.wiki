@@ -1,1 +1,1 @@
-# **__**WELCOME
+__WELCOME
